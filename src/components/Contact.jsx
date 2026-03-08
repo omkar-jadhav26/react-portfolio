@@ -3,8 +3,8 @@ function Contact() {
     <section id="contact">
       <h2>Contact</h2>
 
-      <p>Email: yourmail@gmail.com</p>
-      <p>Phone: +91 987654321</p>
+      <p>Email: Omkar.jadhavv260626@gmail.com</p>
+      <p>Phone: +91 8928373190</p>
 
     </section>
   )
